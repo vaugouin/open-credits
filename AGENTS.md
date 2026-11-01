@@ -1,5 +1,9 @@
 # AGENTS.md - Agent guide for open-credits
 
+## Canary
+
+Start every reply with "Philippe,": no exceptions, including short replies and tool summaries.
+
 Single canonical guide for coding agents in this repository. `CLAUDE.md` only points here. What the project is and its principles: [README.md](README.md). Agent BBB ecosystem, role: acquisition; the master database is the `T_WC_OC_*` tables of the T2S MariaDB (`doc/data-model.md`, decisions on the open questions, item 1).
 
 ## Where the decisions live
